@@ -24,8 +24,8 @@ export default function Page() {
         <Training />
         <Quiz />
         <MonitoringDashboard />
-        <Roadmap />
         <Creator />
+        <Roadmap />
       </main>
       <SiteFooter />
     </>
