@@ -2,6 +2,7 @@ import { SiteHeader } from '@/components/nexus/site-header'
 import { Hero } from '@/components/nexus/hero'
 import { About } from '@/components/nexus/about'
 import { Training } from '@/components/nexus/training'
+import { Quiz } from '@/components/nexus/quiz'
 import { MonitoringDashboard } from '@/components/nexus/monitoring-dashboard'
 import { Creator } from '@/components/nexus/creator'
 import { SiteFooter } from '@/components/nexus/site-footer'
@@ -20,6 +21,7 @@ export default function Page() {
         <Hero />
         <About />
         <Training />
+        <Quiz />
         <MonitoringDashboard />
         <Creator />
       </main>
