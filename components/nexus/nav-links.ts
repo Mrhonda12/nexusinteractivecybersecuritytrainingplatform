@@ -4,5 +4,6 @@ export const navLinks = [
   { href: '#training', label: 'Training' },
   { href: '#quiz', label: 'Quiz' },
   { href: '#monitoring', label: 'Monitoring' },
+  { href: '#roadmap', label: 'Roadmap' },
   { href: '#creator', label: 'Creator' },
 ] as const

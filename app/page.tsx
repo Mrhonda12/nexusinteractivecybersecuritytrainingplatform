@@ -4,6 +4,7 @@ import { About } from '@/components/nexus/about'
 import { Training } from '@/components/nexus/training'
 import { Quiz } from '@/components/nexus/quiz'
 import { MonitoringDashboard } from '@/components/nexus/monitoring-dashboard'
+import { Roadmap } from '@/components/nexus/roadmap'
 import { Creator } from '@/components/nexus/creator'
 import { SiteFooter } from '@/components/nexus/site-footer'
 
@@ -23,6 +24,7 @@ export default function Page() {
         <Training />
         <Quiz />
         <MonitoringDashboard />
+        <Roadmap />
         <Creator />
       </main>
       <SiteFooter />
